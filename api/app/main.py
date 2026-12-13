@@ -18,6 +18,8 @@ from app.api.router import api_router
 from app.core.config import Settings, get_settings
 from app.db.mongo import MongoManager
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("nunos.backend")
 
 
